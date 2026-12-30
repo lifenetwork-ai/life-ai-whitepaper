@@ -1,8 +1,8 @@
 # Life AI: A Clinical Coordination Layer for AI-Generated Drugs
 
-Technical whitepaper · Tuan Cao · Revision of 1 December 2026 (supersedes the revision of 30 November 2026)
+Technical whitepaper · Tuan Cao · Revision 2, 29 December 2026 (supersedes the revision of 1 December 2026)
 
-📄 **[Read the full whitepaper (PDF, 76 pages)](./Life-AI-Whitepaper-Full.pdf)**
+📄 **[Read the full whitepaper (PDF, 91 pages)](./Life-AI-Whitepaper-Full.pdf)**
 
 ## Summary
 
@@ -17,4 +17,5 @@ Life AI is a clinical coordination layer for the validation of AI-generated drug
 
 | Version | Date | File |
 |---|---|---|
-| v1.0 | 2026-12-01 | [Life-AI-Whitepaper-Full.pdf](./Life-AI-Whitepaper-Full.pdf) |
+| v2.0 | 2026-12-29 | [Life-AI-Whitepaper-Full.pdf](./Life-AI-Whitepaper-Full.pdf) (revision 2) |
+| v1.0 | 2026-12-01 | [Release v1.0](https://github.com/lifenetwork-ai/life-ai-whitepaper/releases/tag/v1.0) |
